@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tablas HTML - Ejercicio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        /* Estilos Tabla I */
+        .tabla-uno {
+            border-collapse: separate;
+            border-spacing: 4px;
+            margin-bottom: 50px;
+        }
+        .tabla-uno th, .tabla-uno td {
+            padding: 10px 20px;
+            color: #000;
+            font-weight: bold;
+            text-align: left;
+        }
+        .rojo { background-color: #FF0000; }
+        .verde { background-color: #008000; }
+
+        /* Estilos Tabla II */
+        .tabla-dos {
+            border-collapse: collapse;
+            width: 80%;
+            font-family: "Times New Roman", Times, serif;
+        }
+        .tabla-dos th, .tabla-dos td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        .tabla-dos caption, .tabla-uno caption {
+            text-align: left;
+            margin-bottom: 10px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+
+    <table class="tabla-uno">
+        <caption>Tabla I: Ejemplo de tabla de contenido</caption>
+        <thead>
+            <tr>
+                <th class="rojo">Nombre</th>
+                <th class="verde">Apellidos</th>
+                <th class="verde">Edad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="rojo">Jorge</td>
+                <td class="verde">Oliva</td>
+                <td class="verde">35</td>
+            </tr>
+            <tr>
+                <td class="rojo">Raquel</td>
+                <td class="verde">Gimenez</td>
+                <td class="verde">34</td>
+            </tr>
+            <tr>
+                <td class="rojo">María</td>
+                <td class="verde">Ruiz</td>
+                <td class="verde">87</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <table class="tabla-dos">
+        <caption>Tabla II: Agrupación de celdas en horizontal y vertical</caption>
+        <thead>
+            <tr>
+                <th>Encabezado 1</th>
+                <th>Encabezado 2</th>
+                <th>Encabezado 3</th>
+                <th>Encabezado 4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Campo 1</td>
+                <td>Campo 2</td>
+                <td>Campo 3</td>
+                <td>Campo 4</td>
+            </tr>
+            <tr>
+                <td colspan="2">Campo 6</td>
+                <td>Campo 8</td>
+            </tr>
+            <tr>
+                <td>Campo 10</td>
+                <td>Campo 11</td>
+                <td colspan="2" rowspan="2">Campo 12</td>
+            </tr>
+            <tr>
+                <td>Campo 13</td>
+                <td>Campo 14</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
